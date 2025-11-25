@@ -1,0 +1,2 @@
+#  VSDBaby SoC — A Complete RISC-V System-on-Chip (RTL → GDSII)
+VSDBabySoC is a fully working, silicon-ready RISC-V based System-on-Chip built using a complete open-source EDA flow. This repository documents the entire 9-week RTL-to-GDSII journey, including RTL design, verification, synthesis, physical design, timing closure, and tape-out readiness.  This project integrates a 32-bit RISC-V CPU (RVMYTH) with real analog macros (PLL + 10-bit DAC) and demonstrates a full SoC design cycle using the Sky130 PDK.
